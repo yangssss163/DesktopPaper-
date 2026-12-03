@@ -1,0 +1,6 @@
+E:\ideas\DesktopPaper(循环)\dist\D3DCompiler_47_cor3.dll
+E:\ideas\DesktopPaper(循环)\dist\PenImc_cor3.dll
+E:\ideas\DesktopPaper(循环)\dist\PresentationNative_cor3.dll
+E:\ideas\DesktopPaper(循环)\dist\vcruntime140_cor3.dll
+E:\ideas\DesktopPaper(循环)\dist\wpfgfx_cor3.dll
+E:\ideas\DesktopPaper(循环)\dist\DesktopPaper.exe
